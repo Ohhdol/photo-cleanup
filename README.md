@@ -17,6 +17,18 @@ The app is in English and Korean and follows your Mac's language.
 
 You need macOS 15 or later. It is built for Apple silicon and Intel Macs, but has only been run on Apple silicon so far.
 
+### With one line in Terminal
+
+```
+curl -fsSL https://raw.githubusercontent.com/Ohhdol/photo-cleanup/main/install.sh | bash
+```
+
+This downloads the newest release, checks that the file is not damaged, puts the app in Applications and opens it. Run the same line again to update. Then press **Start** and allow full access to your photos.
+
+**Good to know:** macOS usually does not show its "cannot check the developer" warning for apps installed this way. Apple has still not checked this app. You can read [the script](install.sh) before you run it.
+
+### Without Terminal
+
 1. Download `Photo-Cleanup.zip` from [Releases](../../releases), open it, and move **Photo Cleanup** to Applications.
 2. Open the app. macOS will warn that it cannot check the developer. Press **Done**, not Move to Trash.
 3. Go to **System Settings > Privacy & Security**, scroll down, and press **Open Anyway**. You only do this once per version.

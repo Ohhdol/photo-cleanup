@@ -25,7 +25,7 @@ The project has no server, no analytics, no crash reports and no automatic updat
 ## What this cannot protect against
 
 - Harmful software already running on your Mac under your account.
-- Changed copies of the app. Download it only from this repository's Releases page and compare the checksum.
+- Changed copies of the app. Get it only from this repository, with the install line in the README or from the Releases page. The install line compares the checksum for you. That catches a damaged download, but not a break-in to this GitHub account, because the checksum is kept in the same place.
 - What OpenAI or Anthropic do with the text you send. Their own terms apply.
 
 The app is not notarized by Apple. After an update, macOS may ask whether the new version may use your saved key. Allow it only if you installed the update yourself, or press Deny and connect again.
